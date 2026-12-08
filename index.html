@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; frame-ancestors 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self' mailto: https://quellen.brandmeister.ai; base-uri 'self'; object-src 'none'; frame-ancestors 'self'">
 <title>brandmeister.ai — Wir bringen Ihrer KI Feuerwehr bei</title>
 <meta name="description" content="Wir bringen Ihrer KI Feuerwehr bei: brandmeister.ai versorgt sie mit Feuerwehrrecht, Satzungen und Einsatzwissen. Vorschriftengenau, zitierfähig und laufend aktualisiert.">
 <link rel="canonical" href="https://brandmeister.ai/">
@@ -457,6 +457,15 @@ details.it{margin-top:22px;}
 .hero-head .hero-note{margin-top:14px;}
 .hero-head .hero-alt{margin-top:10px;}
 .proofline.byline .wrap{font-family:var(--serif);font-style:italic;font-size:19px;letter-spacing:0;color:var(--ink-2);padding-top:14px;padding-bottom:14px;}
+
+/* Suchband (08.12.2026): ersetzt die Bauchbinde; Ziel quellen.<marke>/s?q= */
+.suchband{border-top:2px solid var(--acc);border-bottom:1px solid var(--line);background:var(--paper-2,#f7f6f2);}
+.suchband-form{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 14px;padding:18px 0;margin:0;}
+.suchband-form label{font-weight:600;font-size:16px;color:var(--ink);}
+.suchband-form input{flex:1 1 320px;max-width:520px;min-width:0;padding:11px 14px;border:1px solid var(--line-2);border-radius:6px;background:#fff;font:inherit;font-size:16px;color:var(--ink);}
+.suchband-form input:focus{outline:2px solid var(--acc);outline-offset:1px;}
+.suchband-form button{padding:11px 20px;border:0;border-radius:6px;background:var(--acc);color:#fff;font:inherit;font-weight:600;cursor:pointer;}
+.suchband-form button:hover{background:var(--acc-ink);}
 </style>
 <script type="application/ld+json">
 {
@@ -569,11 +578,13 @@ details.it{margin-top:22px;}
 </div>
 </section>
 
-<!-- TRUST STRIP -->
-<div class="trust"><div class="wrap trust-inner">
-  <div class="trust-item"><svg class="ti"><use href="#i-shield"/></svg> EU-Souverän</div><div class="trust-sep"></div>
-  <div class="trust-item"><svg class="ti"><use href="#i-file"/></svg> Konform mit DSGVO und KI-Verordnung</div><div class="trust-sep"></div>
-  <div class="trust-item"><svg class="ti"><use href="#i-cpu"/></svg> Kompatibel mit allen gängigen KI-Lösungen</div>
+<!-- SUCHBAND -->
+<div class="suchband"><div class="wrap">
+  <form class="suchband-form" action="https://quellen.brandmeister.ai/s" method="get" role="search">
+    <label for="quellen-q">Quellen durchsuchen:</label>
+    <input id="quellen-q" name="q" type="search" placeholder="z. B. Feuerwehrsatzung Bad Boll" autocomplete="off" required>
+    <button type="submit">Suchen</button>
+  </form>
 </div></div>
 
 <div class="lexwrap"><div class="wrap">

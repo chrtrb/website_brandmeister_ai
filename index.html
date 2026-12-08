@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self' mailto: https://quellen.brandmeister.ai; base-uri 'self'; object-src 'none'; frame-ancestors 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://quellen.brandmeister.ai; style-src 'self' 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; media-src 'self'; connect-src 'self' https://quellen.brandmeister.ai; form-action 'self' mailto: https://quellen.brandmeister.ai; base-uri 'self'; object-src 'none'; frame-ancestors 'self'">
 <title>brandmeister.ai — Wir bringen Ihrer KI Feuerwehr bei</title>
 <meta name="description" content="Wir bringen Ihrer KI Feuerwehr bei: brandmeister.ai versorgt sie mit Feuerwehrrecht, Satzungen und Einsatzwissen. Vorschriftengenau, zitierfähig und laufend aktualisiert.">
 <link rel="canonical" href="https://brandmeister.ai/">
@@ -919,5 +919,6 @@ if(navBurger&&navLinks){
   navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');navBurger.setAttribute('aria-expanded','false');}));
 }
 </script>
+<script src="https://quellen.brandmeister.ai/vorschau.js" defer crossorigin="anonymous" integrity="sha384-o8Adf3fu2NqC9W9T4Le1KfJDfRGHs4JX69aQfKBdxKYhxiLEtL0pzPyn0ob2bLXs"></script>
 </body>
 </html>
